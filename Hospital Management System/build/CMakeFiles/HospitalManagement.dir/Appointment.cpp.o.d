@@ -1,6 +1,6 @@
 CMakeFiles/HospitalManagement.dir/Appointment.cpp.o: \
-  /Users/deepakkumar/Hospital\ Management\ System/Appointment.cpp \
-  /Users/deepakkumar/Hospital\ Management\ System/Appointment.h \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Appointment.cpp \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Appointment.h \
   /opt/homebrew/opt/qt/include/QtCore/QString \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstring.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qchar.h \

@@ -1,5 +1,5 @@
-/Users/deepakkumar/Hospital\ Management\ System/build/HospitalManagement_autogen/EWIEGA46WW/moc_MainWindow.cpp: /Users/deepakkumar/Hospital\ Management\ System/MainWindow.h \
-  /Users/deepakkumar/Hospital\ Management\ System/build/HospitalManagement_autogen/moc_predefs.h \
+/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/build/HospitalManagement_autogen/EWIEGA46WW/moc_MainWindow.cpp: /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/MainWindow.h \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/build/HospitalManagement_autogen/moc_predefs.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk/usr/include/Availability.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk/usr/include/AvailabilityInternal.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk/usr/include/AvailabilityInternalLegacy.h \

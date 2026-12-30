@@ -20,9 +20,13 @@ events:
     names:
       - "uname"
     candidate_directories:
+      - "/opt/homebrew/opt/qt/bin/"
+      - "/opt/homebrew/opt/qt/sbin/"
+      - "/opt/homebrew/opt/qt/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -33,18 +37,26 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     searched_directories:
+      - "/opt/homebrew/opt/qt/bin/uname"
+      - "/opt/homebrew/opt/qt/sbin/uname"
+      - "/opt/homebrew/opt/qt/uname"
+      - "/Applications/Docker.app/Contents/Resources/bin/uname"
+      - "/Users/deepakkumar/.local/bin/uname"
       - "/opt/homebrew/bin/uname"
       - "/opt/homebrew/sbin/uname"
-      - "/Users/deepakkumar/.local/bin/uname"
       - "/usr/local/bin/uname"
       - "/System/Cryptexes/App/usr/bin/uname"
     found: "/usr/bin/uname"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -55,7 +67,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "message-v1"
     backtrace:
@@ -84,9 +101,13 @@ events:
       - "make"
       - "smake"
     candidate_directories:
+      - "/opt/homebrew/opt/qt/bin/"
+      - "/opt/homebrew/opt/qt/sbin/"
+      - "/opt/homebrew/opt/qt/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -97,10 +118,15 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     searched_directories:
+      - "/opt/homebrew/opt/qt/bin/gmake"
+      - "/opt/homebrew/opt/qt/sbin/gmake"
+      - "/opt/homebrew/opt/qt/gmake"
+      - "/Applications/Docker.app/Contents/Resources/bin/gmake"
+      - "/Users/deepakkumar/.local/bin/gmake"
       - "/opt/homebrew/bin/gmake"
       - "/opt/homebrew/sbin/gmake"
-      - "/Users/deepakkumar/.local/bin/gmake"
       - "/usr/local/bin/gmake"
       - "/System/Cryptexes/App/usr/bin/gmake"
       - "/usr/bin/gmake"
@@ -111,17 +137,25 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/gmake"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/gmake"
       - "/pkg/env/global/bin/gmake"
+      - "/Users/deepakkumar/.docker/bin/gmake"
+      - "/opt/homebrew/opt/qt/bin/make"
+      - "/opt/homebrew/opt/qt/sbin/make"
+      - "/opt/homebrew/opt/qt/make"
+      - "/Applications/Docker.app/Contents/Resources/bin/make"
+      - "/Users/deepakkumar/.local/bin/make"
       - "/opt/homebrew/bin/make"
       - "/opt/homebrew/sbin/make"
-      - "/Users/deepakkumar/.local/bin/make"
       - "/usr/local/bin/make"
       - "/System/Cryptexes/App/usr/bin/make"
     found: "/usr/bin/make"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -132,7 +166,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -160,9 +199,13 @@ events:
       - "clang++"
       - "dpclang++"
     candidate_directories:
+      - "/opt/homebrew/opt/qt/bin/"
+      - "/opt/homebrew/opt/qt/sbin/"
+      - "/opt/homebrew/opt/qt/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -173,18 +216,26 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     searched_directories:
+      - "/opt/homebrew/opt/qt/bin/c++"
+      - "/opt/homebrew/opt/qt/sbin/c++"
+      - "/opt/homebrew/opt/qt/c++"
+      - "/Applications/Docker.app/Contents/Resources/bin/c++"
+      - "/Users/deepakkumar/.local/bin/c++"
       - "/opt/homebrew/bin/c++"
       - "/opt/homebrew/sbin/c++"
-      - "/Users/deepakkumar/.local/bin/c++"
       - "/usr/local/bin/c++"
       - "/System/Cryptexes/App/usr/bin/c++"
     found: "/usr/bin/c++"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -195,7 +246,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -222,10 +278,13 @@ events:
       - "/opt/homebrew/share/cmake/Modules/"
     found: "/opt/homebrew/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -236,7 +295,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "message-v1"
     backtrace:
@@ -257,7 +321,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is AppleClang, found in:
-        /Users/deepakkumar/Hospital Management System/build/CMakeFiles/4.5.1/CompilerIdCXX/a.out
+        /Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/4.5.1/CompilerIdCXX/a.out
       
   -
     kind: "message-v1"
@@ -321,9 +385,10 @@ events:
       - "ar"
     candidate_directories:
       - "/usr/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -333,12 +398,16 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     found: "/usr/bin/ar"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -349,7 +418,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -371,9 +445,10 @@ events:
       - "ranlib"
     candidate_directories:
       - "/usr/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -383,12 +458,16 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     found: "/usr/bin/ranlib"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -399,7 +478,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -421,9 +505,10 @@ events:
       - "strip"
     candidate_directories:
       - "/usr/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -433,12 +518,16 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     found: "/usr/bin/strip"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -449,7 +538,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -471,9 +565,10 @@ events:
       - "ld"
     candidate_directories:
       - "/usr/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -483,12 +578,16 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     found: "/usr/bin/ld"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -499,7 +598,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -521,9 +625,10 @@ events:
       - "nm"
     candidate_directories:
       - "/usr/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -533,12 +638,16 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     found: "/usr/bin/nm"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -549,7 +658,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -571,9 +685,10 @@ events:
       - "objdump"
     candidate_directories:
       - "/usr/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -583,12 +698,16 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     found: "/usr/bin/objdump"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -599,7 +718,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -621,9 +745,10 @@ events:
       - "objcopy"
     candidate_directories:
       - "/usr/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -633,11 +758,13 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     searched_directories:
       - "/usr/bin/objcopy"
+      - "/Applications/Docker.app/Contents/Resources/bin/objcopy"
+      - "/Users/deepakkumar/.local/bin/objcopy"
       - "/opt/homebrew/bin/objcopy"
       - "/opt/homebrew/sbin/objcopy"
-      - "/Users/deepakkumar/.local/bin/objcopy"
       - "/usr/local/bin/objcopy"
       - "/System/Cryptexes/App/usr/bin/objcopy"
       - "/bin/objcopy"
@@ -647,12 +774,16 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/objcopy"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/objcopy"
       - "/pkg/env/global/bin/objcopy"
+      - "/Users/deepakkumar/.docker/bin/objcopy"
     found: false
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -663,7 +794,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -685,9 +821,10 @@ events:
       - "readelf"
     candidate_directories:
       - "/usr/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -697,11 +834,13 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     searched_directories:
       - "/usr/bin/readelf"
+      - "/Applications/Docker.app/Contents/Resources/bin/readelf"
+      - "/Users/deepakkumar/.local/bin/readelf"
       - "/opt/homebrew/bin/readelf"
       - "/opt/homebrew/sbin/readelf"
-      - "/Users/deepakkumar/.local/bin/readelf"
       - "/usr/local/bin/readelf"
       - "/System/Cryptexes/App/usr/bin/readelf"
       - "/bin/readelf"
@@ -711,12 +850,16 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/readelf"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/readelf"
       - "/pkg/env/global/bin/readelf"
+      - "/Users/deepakkumar/.docker/bin/readelf"
     found: false
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -727,7 +870,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -749,9 +897,10 @@ events:
       - "dlltool"
     candidate_directories:
       - "/usr/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -761,11 +910,13 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     searched_directories:
       - "/usr/bin/dlltool"
+      - "/Applications/Docker.app/Contents/Resources/bin/dlltool"
+      - "/Users/deepakkumar/.local/bin/dlltool"
       - "/opt/homebrew/bin/dlltool"
       - "/opt/homebrew/sbin/dlltool"
-      - "/Users/deepakkumar/.local/bin/dlltool"
       - "/usr/local/bin/dlltool"
       - "/System/Cryptexes/App/usr/bin/dlltool"
       - "/bin/dlltool"
@@ -775,12 +926,16 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/dlltool"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/dlltool"
       - "/pkg/env/global/bin/dlltool"
+      - "/Users/deepakkumar/.docker/bin/dlltool"
     found: false
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -791,7 +946,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -813,9 +973,10 @@ events:
       - "addr2line"
     candidate_directories:
       - "/usr/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -825,11 +986,13 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     searched_directories:
       - "/usr/bin/addr2line"
+      - "/Applications/Docker.app/Contents/Resources/bin/addr2line"
+      - "/Users/deepakkumar/.local/bin/addr2line"
       - "/opt/homebrew/bin/addr2line"
       - "/opt/homebrew/sbin/addr2line"
-      - "/Users/deepakkumar/.local/bin/addr2line"
       - "/usr/local/bin/addr2line"
       - "/System/Cryptexes/App/usr/bin/addr2line"
       - "/bin/addr2line"
@@ -839,12 +1002,16 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/addr2line"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/addr2line"
       - "/pkg/env/global/bin/addr2line"
+      - "/Users/deepakkumar/.docker/bin/addr2line"
     found: false
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -855,7 +1022,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -877,9 +1049,10 @@ events:
       - "tapi"
     candidate_directories:
       - "/usr/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/bin/"
@@ -889,11 +1062,13 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     searched_directories:
       - "/usr/bin/tapi"
+      - "/Applications/Docker.app/Contents/Resources/bin/tapi"
+      - "/Users/deepakkumar/.local/bin/tapi"
       - "/opt/homebrew/bin/tapi"
       - "/opt/homebrew/sbin/tapi"
-      - "/Users/deepakkumar/.local/bin/tapi"
       - "/usr/local/bin/tapi"
       - "/System/Cryptexes/App/usr/bin/tapi"
       - "/bin/tapi"
@@ -903,12 +1078,16 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/tapi"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
       - "/pkg/env/global/bin/tapi"
+      - "/Users/deepakkumar/.docker/bin/tapi"
     found: false
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -919,7 +1098,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -940,9 +1124,13 @@ events:
     names:
       - "install_name_tool"
     candidate_directories:
+      - "/opt/homebrew/opt/qt/bin/"
+      - "/opt/homebrew/opt/qt/sbin/"
+      - "/opt/homebrew/opt/qt/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -953,18 +1141,26 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
     searched_directories:
+      - "/opt/homebrew/opt/qt/bin/install_name_tool"
+      - "/opt/homebrew/opt/qt/sbin/install_name_tool"
+      - "/opt/homebrew/opt/qt/install_name_tool"
+      - "/Applications/Docker.app/Contents/Resources/bin/install_name_tool"
+      - "/Users/deepakkumar/.local/bin/install_name_tool"
       - "/opt/homebrew/bin/install_name_tool"
       - "/opt/homebrew/sbin/install_name_tool"
-      - "/Users/deepakkumar/.local/bin/install_name_tool"
       - "/usr/local/bin/install_name_tool"
       - "/System/Cryptexes/App/usr/bin/install_name_tool"
     found: "/usr/bin/install_name_tool"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "/opt/homebrew/opt/qt"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -975,7 +1171,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
   -
     kind: "try_compile-v1"
@@ -986,8 +1187,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-rvrlkM"
-      binary: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-rvrlkM"
+      source: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-WAM7e8"
+      binary: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-WAM7e8"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1001,19 +1202,19 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: '/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-rvrlkM'
+        Change Dir: '/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-WAM7e8'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9ffcd/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_9ffcd.dir/build.make CMakeFiles/cmTC_9ffcd.dir/build
-        Building CXX object CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d887f/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_d887f.dir/build.make CMakeFiles/cmTC_d887f.dir/build
+        Building CXX object CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Apple clang version 21.0.0 (clang-2100.1.1.101)
         Target: arm64-apple-darwin25.6.0
         Thread model: posix
         InstalledDir: /Library/Developer/CommandLineTools/usr/bin
         clang++: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1"
-         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-rvrlkM" -target-linker-version 1267 -v "-fcoverage-compilation-dir=/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-rvrlkM" -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+         "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-WAM7e8" -target-linker-version 1267 -v "-fcoverage-compilation-dir=/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-WAM7e8" -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.6.0
         ignoring nonexistent directory "/usr/local/include"
         ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"
@@ -1027,13 +1228,13 @@ events:
          /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
          /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        Linking CXX executable cmTC_9ffcd
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9ffcd.dir/link.txt --verbose=1
+        Linking CXX executable cmTC_d887f
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d887f.dir/link.txt --verbose=1
         Apple clang version 21.0.0 (clang-2100.1.1.101)
         Target: arm64-apple-darwin25.6.0
         Thread model: posix
         InstalledDir: /Library/Developer/CommandLineTools/usr/bin
-         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_9ffcd -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
+         "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_d887f -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-1267
         BUILD 16:38:58 Jun  8 2026
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
@@ -1045,7 +1246,7 @@ events:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/swift
         Framework search paths:
         	/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks
-        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_9ffcd
+        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_d887f
         
       exitCode: 0
   -
@@ -1089,19 +1290,19 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-rvrlkM']
+        ignore line: [Change Dir: '/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-WAM7e8']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9ffcd/fast]
-        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_9ffcd.dir/build.make CMakeFiles/cmTC_9ffcd.dir/build]
-        ignore line: [Building CXX object CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d887f/fast]
+        ignore line: [/Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_d887f.dir/build.make CMakeFiles/cmTC_d887f.dir/build]
+        ignore line: [Building CXX object CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
         ignore line: [Target: arm64-apple-darwin25.6.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
         ignore line: [clang++: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/usr/bin/../include/c++/v1"]
-        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-rvrlkM" -target-linker-version 1267 -v "-fcoverage-compilation-dir=/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-rvrlkM" -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [ "/Library/Developer/CommandLineTools/usr/bin/clang" -cc1 -triple arm64-apple-macosx26.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -fno-sized-deallocation -target-sdk-version=26.5 -fvisibility-inlines-hidden-static-local-var -fno-modulemap-allow-subdirectory-search -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -enable-tlsdesc -target-cpu apple-m1 -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +ccpp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +flagm -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb "-fdebug-compilation-dir=/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-WAM7e8" -target-linker-version 1267 -v "-fcoverage-compilation-dir=/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-WAM7e8" -resource-dir /Library/Developer/CommandLineTools/usr/lib/clang/21 -dependency-file CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Library/Developer/CommandLineTools/usr/lib/clang/21/include -internal-externc-isystem /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Library/Developer/CommandLineTools/usr/include -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/Library/Frameworks -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -Wno-error=allocator-wrappers -fdwarf2-cfi-asm -o CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [clang -cc1 version 21.0.0 (clang-2100.1.1.101) default target arm64-apple-darwin25.6.0]
         ignore line: [ignoring nonexistent directory "/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/local/include"]
@@ -1115,14 +1316,14 @@ events:
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking CXX executable cmTC_9ffcd]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9ffcd.dir/link.txt --verbose=1]
+        ignore line: [Linking CXX executable cmTC_d887f]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d887f.dir/link.txt --verbose=1]
         ignore line: [Apple clang version 21.0.0 (clang-2100.1.1.101)]
         ignore line: [Target: arm64-apple-darwin25.6.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Library/Developer/CommandLineTools/usr/bin]
-        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_9ffcd -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> linker [/Library/Developer/CommandLineTools/usr/bin/ld]
-        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_9ffcd -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_d887f -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> linker [/Library/Developer/CommandLineTools/usr/bin/ld]
+        link line: [ "/Library/Developer/CommandLineTools/usr/bin/ld" -demangle -lto_library /Library/Developer/CommandLineTools/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 26.0.0 26.5 -syslibroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_d887f -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
           arg [/Library/Developer/CommandLineTools/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -1139,12 +1340,12 @@ events:
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore, skip following value
-          arg [cmTC_9ffcd] ==> skip value of -o
+          arg [cmTC_d887f] ==> skip value of -o
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-search_paths_first] ==> ignore
           arg [-headerpad_max_install_names] ==> ignore
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_9ffcd.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_d887f.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lc++] ==> lib [c++]
           arg [-lSystem] ==> lib [System]
           arg [/Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a] ==> lib [/Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.osx.a]
@@ -1194,8 +1395,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-9dHybb"
-      binary: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-9dHybb"
+      source: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-mC6YRO"
+      binary: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-mC6YRO"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1209,15 +1410,15 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-9dHybb'
+        Change Dir: '/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-mC6YRO'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_cc25a/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_cc25a.dir/build.make CMakeFiles/cmTC_cc25a.dir/build
-        Building CXX object CMakeFiles/cmTC_cc25a.dir/src.cxx.o
-        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++20 -arch arm64 -MD -MT CMakeFiles/cmTC_cc25a.dir/src.cxx.o -MF CMakeFiles/cmTC_cc25a.dir/src.cxx.o.d -o CMakeFiles/cmTC_cc25a.dir/src.cxx.o -c "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-9dHybb/src.cxx"
-        Linking CXX executable cmTC_cc25a
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cc25a.dir/link.txt --verbose=1
-        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_cc25a.dir/src.cxx.o -o cmTC_cc25a
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_80232/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_80232.dir/build.make CMakeFiles/cmTC_80232.dir/build
+        Building CXX object CMakeFiles/cmTC_80232.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++20 -arch arm64 -MD -MT CMakeFiles/cmTC_80232.dir/src.cxx.o -MF CMakeFiles/cmTC_80232.dir/src.cxx.o.d -o CMakeFiles/cmTC_80232.dir/src.cxx.o -c "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-mC6YRO/src.cxx"
+        Linking CXX executable cmTC_80232
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_80232.dir/link.txt --verbose=1
+        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_80232.dir/src.cxx.o -o cmTC_80232
         
       exitCode: 0
   -
@@ -1274,35 +1475,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6CoreToolsConfig.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6CoreToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6coretools-config.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6coretools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6CoreTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6CoreTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6coretools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6CoreTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6CoreTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6coretools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6CoreTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6CoreTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6coretools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1344,14 +1545,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -1362,7 +1560,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -1441,35 +1644,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6GuiToolsConfig.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6GuiToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6guitools-config.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6guitools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6GuiTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6GuiTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6guitools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6GuiTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6GuiTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6guitools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6GuiTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6GuiTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6guitools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1511,14 +1714,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -1529,7 +1729,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -1605,35 +1810,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6WidgetsToolsConfig.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6WidgetsToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6widgetstools-config.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6widgetstools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6WidgetsTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6WidgetsTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6widgetstools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6WidgetsTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6WidgetsTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgetstools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6WidgetsTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6WidgetsTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6widgetstools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1675,14 +1880,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -1693,7 +1895,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -1739,8 +1946,8 @@ events:
     checks:
       - "Performing Test HAVE_STDATOMIC"
     directories:
-      source: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-9aNlin"
-      binary: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-9aNlin"
+      source: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-DIz95i"
+      binary: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-DIz95i"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1754,15 +1961,15 @@ events:
       variable: "HAVE_STDATOMIC"
       cached: true
       stdout: |
-        Change Dir: '/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-9aNlin'
+        Change Dir: '/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-DIz95i'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_82977/fast
-        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_82977.dir/build.make CMakeFiles/cmTC_82977.dir/build
-        Building CXX object CMakeFiles/cmTC_82977.dir/src.cxx.o
-        /usr/bin/c++ -DHAVE_STDATOMIC  -std=gnu++20 -arch arm64 -MD -MT CMakeFiles/cmTC_82977.dir/src.cxx.o -MF CMakeFiles/cmTC_82977.dir/src.cxx.o.d -o CMakeFiles/cmTC_82977.dir/src.cxx.o -c "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-9aNlin/src.cxx"
-        Linking CXX executable cmTC_82977
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_82977.dir/link.txt --verbose=1
-        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_82977.dir/src.cxx.o -o cmTC_82977
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_96487/fast
+        /Library/Developer/CommandLineTools/usr/bin/make  -f CMakeFiles/cmTC_96487.dir/build.make CMakeFiles/cmTC_96487.dir/build
+        Building CXX object CMakeFiles/cmTC_96487.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_STDATOMIC  -std=gnu++20 -arch arm64 -MD -MT CMakeFiles/cmTC_96487.dir/src.cxx.o -MF CMakeFiles/cmTC_96487.dir/src.cxx.o.d -o CMakeFiles/cmTC_96487.dir/src.cxx.o -c "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/CMakeScratch/TryCompile-DIz95i/src.cxx"
+        Linking CXX executable cmTC_96487
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_96487.dir/link.txt --verbose=1
+        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cmTC_96487.dir/src.cxx.o -o cmTC_96487
         
       exitCode: 0
   -
@@ -1795,22 +2002,11 @@ events:
       - "/opt/homebrew/opt/qt/bin/"
       - "/opt/homebrew/opt/qt/sbin/"
       - "/opt/homebrew/opt/qt/"
-      - "/opt/homebrew/opt/qt6/bin/"
-      - "/opt/homebrew/opt/qt6/sbin/"
-      - "/opt/homebrew/opt/qt6/"
-      - "/opt/homebrew/opt/qt@6/bin/"
-      - "/opt/homebrew/opt/qt@6/sbin/"
-      - "/opt/homebrew/opt/qt@6/"
-      - "/usr/local/opt/qt/bin/"
-      - "/usr/local/opt/qt/sbin/"
-      - "/usr/local/opt/qt/"
-      - "/usr/local/opt/qt6/bin/"
-      - "/usr/local/opt/qt6/sbin/"
-      - "/usr/local/opt/qt6/"
       - "/opt/homebrew/opt/qt/bin/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -1821,6 +2017,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
@@ -1856,14 +2053,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -1874,7 +2068,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -1945,35 +2144,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6CoreConfig.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6CoreConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6core-config.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6core-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Core.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6core.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Core.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6core.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6Core.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6Core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6core.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6core.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -2023,14 +2222,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -2041,7 +2237,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2100,19 +2301,17 @@ events:
     candidate_directories:
       - "/opt/homebrew/opt/qt/lib/"
       - "/opt/homebrew/opt/qt/"
-      - "/opt/homebrew/opt/qt6/lib/"
-      - "/opt/homebrew/opt/qt6/"
-      - "/opt/homebrew/opt/qt@6/lib/"
-      - "/opt/homebrew/opt/qt@6/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
       - "/bin/"
       - "/usr/sbin/"
       - "/sbin/"
+      - "/Users/deepakkumar/.docker/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2129,14 +2328,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -2147,7 +2343,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2208,19 +2409,17 @@ events:
     candidate_directories:
       - "/opt/homebrew/opt/qt/lib/"
       - "/opt/homebrew/opt/qt/"
-      - "/opt/homebrew/opt/qt6/lib/"
-      - "/opt/homebrew/opt/qt6/"
-      - "/opt/homebrew/opt/qt@6/lib/"
-      - "/opt/homebrew/opt/qt@6/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
       - "/bin/"
       - "/usr/sbin/"
       - "/sbin/"
+      - "/Users/deepakkumar/.docker/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2237,14 +2436,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -2255,7 +2451,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2316,17 +2517,10 @@ events:
     candidate_directories:
       - "/opt/homebrew/opt/qt/include/"
       - "/opt/homebrew/opt/qt/"
-      - "/opt/homebrew/opt/qt6/include/"
-      - "/opt/homebrew/opt/qt6/"
-      - "/opt/homebrew/opt/qt@6/include/"
-      - "/opt/homebrew/opt/qt@6/"
-      - "/usr/local/opt/qt/include/"
-      - "/usr/local/opt/qt/"
-      - "/usr/local/opt/qt6/include/"
-      - "/usr/local/opt/qt6/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -2337,6 +2531,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/include/"
@@ -2368,17 +2563,10 @@ events:
     searched_directories:
       - "/opt/homebrew/opt/qt/include/OpenGL.framework/Headers/gl.h"
       - "/opt/homebrew/opt/qt/OpenGL.framework/Headers/gl.h"
-      - "/opt/homebrew/opt/qt6/include/OpenGL.framework/Headers/gl.h"
-      - "/opt/homebrew/opt/qt6/OpenGL.framework/Headers/gl.h"
-      - "/opt/homebrew/opt/qt@6/include/OpenGL.framework/Headers/gl.h"
-      - "/opt/homebrew/opt/qt@6/OpenGL.framework/Headers/gl.h"
-      - "/usr/local/opt/qt/include/OpenGL.framework/Headers/gl.h"
-      - "/usr/local/opt/qt/OpenGL.framework/Headers/gl.h"
-      - "/usr/local/opt/qt6/include/OpenGL.framework/Headers/gl.h"
-      - "/usr/local/opt/qt6/OpenGL.framework/Headers/gl.h"
+      - "/Applications/Docker.app/Contents/Resources/bin/OpenGL.framework/Headers/gl.h"
+      - "/Users/deepakkumar/.local/bin/OpenGL.framework/Headers/gl.h"
       - "/opt/homebrew/bin/OpenGL.framework/Headers/gl.h"
       - "/opt/homebrew/sbin/OpenGL.framework/Headers/gl.h"
-      - "/Users/deepakkumar/.local/bin/OpenGL.framework/Headers/gl.h"
       - "/usr/local/bin/OpenGL.framework/Headers/gl.h"
       - "/System/Cryptexes/App/usr/bin/OpenGL.framework/Headers/gl.h"
       - "/usr/bin/OpenGL.framework/Headers/gl.h"
@@ -2389,6 +2577,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/OpenGL.framework/Headers/gl.h"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/OpenGL.framework/Headers/gl.h"
       - "/pkg/env/global/bin/OpenGL.framework/Headers/gl.h"
+      - "/Users/deepakkumar/.docker/bin/OpenGL.framework/Headers/gl.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/OpenGL.framework/Headers/gl.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/OpenGL.framework/Headers/gl.h"
       - "/opt/homebrew/include/OpenGL.framework/Headers/gl.h"
@@ -2416,14 +2605,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -2434,7 +2620,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2495,17 +2686,10 @@ events:
     candidate_directories:
       - "/opt/homebrew/opt/qt/include/"
       - "/opt/homebrew/opt/qt/"
-      - "/opt/homebrew/opt/qt6/include/"
-      - "/opt/homebrew/opt/qt6/"
-      - "/opt/homebrew/opt/qt@6/include/"
-      - "/opt/homebrew/opt/qt@6/"
-      - "/usr/local/opt/qt/include/"
-      - "/usr/local/opt/qt/"
-      - "/usr/local/opt/qt6/include/"
-      - "/usr/local/opt/qt6/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -2516,6 +2700,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/include/"
@@ -2547,17 +2732,10 @@ events:
     searched_directories:
       - "/opt/homebrew/opt/qt/include/OpenGL.framework/Headers/glu.h"
       - "/opt/homebrew/opt/qt/OpenGL.framework/Headers/glu.h"
-      - "/opt/homebrew/opt/qt6/include/OpenGL.framework/Headers/glu.h"
-      - "/opt/homebrew/opt/qt6/OpenGL.framework/Headers/glu.h"
-      - "/opt/homebrew/opt/qt@6/include/OpenGL.framework/Headers/glu.h"
-      - "/opt/homebrew/opt/qt@6/OpenGL.framework/Headers/glu.h"
-      - "/usr/local/opt/qt/include/OpenGL.framework/Headers/glu.h"
-      - "/usr/local/opt/qt/OpenGL.framework/Headers/glu.h"
-      - "/usr/local/opt/qt6/include/OpenGL.framework/Headers/glu.h"
-      - "/usr/local/opt/qt6/OpenGL.framework/Headers/glu.h"
+      - "/Applications/Docker.app/Contents/Resources/bin/OpenGL.framework/Headers/glu.h"
+      - "/Users/deepakkumar/.local/bin/OpenGL.framework/Headers/glu.h"
       - "/opt/homebrew/bin/OpenGL.framework/Headers/glu.h"
       - "/opt/homebrew/sbin/OpenGL.framework/Headers/glu.h"
-      - "/Users/deepakkumar/.local/bin/OpenGL.framework/Headers/glu.h"
       - "/usr/local/bin/OpenGL.framework/Headers/glu.h"
       - "/System/Cryptexes/App/usr/bin/OpenGL.framework/Headers/glu.h"
       - "/usr/bin/OpenGL.framework/Headers/glu.h"
@@ -2568,6 +2746,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/OpenGL.framework/Headers/glu.h"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/OpenGL.framework/Headers/glu.h"
       - "/pkg/env/global/bin/OpenGL.framework/Headers/glu.h"
+      - "/Users/deepakkumar/.docker/bin/OpenGL.framework/Headers/glu.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/OpenGL.framework/Headers/glu.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/OpenGL.framework/Headers/glu.h"
       - "/opt/homebrew/include/OpenGL.framework/Headers/glu.h"
@@ -2595,14 +2774,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -2613,7 +2789,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2671,17 +2852,10 @@ events:
     candidate_directories:
       - "/opt/homebrew/opt/qt/include/"
       - "/opt/homebrew/opt/qt/"
-      - "/opt/homebrew/opt/qt6/include/"
-      - "/opt/homebrew/opt/qt6/"
-      - "/opt/homebrew/opt/qt@6/include/"
-      - "/opt/homebrew/opt/qt@6/"
-      - "/usr/local/opt/qt/include/"
-      - "/usr/local/opt/qt/"
-      - "/usr/local/opt/qt6/include/"
-      - "/usr/local/opt/qt6/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -2692,6 +2866,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/include/"
@@ -2723,17 +2898,10 @@ events:
     searched_directories:
       - "/opt/homebrew/opt/qt/include/vulkan.framework/Headers/vulkan.h"
       - "/opt/homebrew/opt/qt/vulkan.framework/Headers/vulkan.h"
-      - "/opt/homebrew/opt/qt6/include/vulkan.framework/Headers/vulkan.h"
-      - "/opt/homebrew/opt/qt6/vulkan.framework/Headers/vulkan.h"
-      - "/opt/homebrew/opt/qt@6/include/vulkan.framework/Headers/vulkan.h"
-      - "/opt/homebrew/opt/qt@6/vulkan.framework/Headers/vulkan.h"
-      - "/usr/local/opt/qt/include/vulkan.framework/Headers/vulkan.h"
-      - "/usr/local/opt/qt/vulkan.framework/Headers/vulkan.h"
-      - "/usr/local/opt/qt6/include/vulkan.framework/Headers/vulkan.h"
-      - "/usr/local/opt/qt6/vulkan.framework/Headers/vulkan.h"
+      - "/Applications/Docker.app/Contents/Resources/bin/vulkan.framework/Headers/vulkan.h"
+      - "/Users/deepakkumar/.local/bin/vulkan.framework/Headers/vulkan.h"
       - "/opt/homebrew/bin/vulkan.framework/Headers/vulkan.h"
       - "/opt/homebrew/sbin/vulkan.framework/Headers/vulkan.h"
-      - "/Users/deepakkumar/.local/bin/vulkan.framework/Headers/vulkan.h"
       - "/usr/local/bin/vulkan.framework/Headers/vulkan.h"
       - "/System/Cryptexes/App/usr/bin/vulkan.framework/Headers/vulkan.h"
       - "/usr/bin/vulkan.framework/Headers/vulkan.h"
@@ -2744,6 +2912,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/vulkan.framework/Headers/vulkan.h"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/vulkan.framework/Headers/vulkan.h"
       - "/pkg/env/global/bin/vulkan.framework/Headers/vulkan.h"
+      - "/Users/deepakkumar/.docker/bin/vulkan.framework/Headers/vulkan.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/vulkan.framework/Headers/vulkan.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/vulkan.framework/Headers/vulkan.h"
       - "/opt/homebrew/include/vulkan.framework/Headers/vulkan.h"
@@ -2774,17 +2943,10 @@ events:
       - "/System/Library/Frameworks/vulkan.framework/Headers/vulkan.h"
       - "/opt/homebrew/opt/qt/include/vulkan/vulkan.h"
       - "/opt/homebrew/opt/qt/vulkan/vulkan.h"
-      - "/opt/homebrew/opt/qt6/include/vulkan/vulkan.h"
-      - "/opt/homebrew/opt/qt6/vulkan/vulkan.h"
-      - "/opt/homebrew/opt/qt@6/include/vulkan/vulkan.h"
-      - "/opt/homebrew/opt/qt@6/vulkan/vulkan.h"
-      - "/usr/local/opt/qt/include/vulkan/vulkan.h"
-      - "/usr/local/opt/qt/vulkan/vulkan.h"
-      - "/usr/local/opt/qt6/include/vulkan/vulkan.h"
-      - "/usr/local/opt/qt6/vulkan/vulkan.h"
+      - "/Applications/Docker.app/Contents/Resources/bin/vulkan/vulkan.h"
+      - "/Users/deepakkumar/.local/bin/vulkan/vulkan.h"
       - "/opt/homebrew/bin/vulkan/vulkan.h"
       - "/opt/homebrew/sbin/vulkan/vulkan.h"
-      - "/Users/deepakkumar/.local/bin/vulkan/vulkan.h"
       - "/usr/local/bin/vulkan/vulkan.h"
       - "/System/Cryptexes/App/usr/bin/vulkan/vulkan.h"
       - "/usr/bin/vulkan/vulkan.h"
@@ -2795,6 +2957,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/vulkan/vulkan.h"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/vulkan/vulkan.h"
       - "/pkg/env/global/bin/vulkan/vulkan.h"
+      - "/Users/deepakkumar/.docker/bin/vulkan/vulkan.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/vulkan/vulkan.h"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/vulkan/vulkan.h"
       - "/opt/homebrew/include/vulkan/vulkan.h"
@@ -2827,14 +2990,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -2845,7 +3005,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -2903,19 +3068,17 @@ events:
     candidate_directories:
       - "/opt/homebrew/opt/qt/lib/"
       - "/opt/homebrew/opt/qt/"
-      - "/opt/homebrew/opt/qt6/lib/"
-      - "/opt/homebrew/opt/qt6/"
-      - "/opt/homebrew/opt/qt@6/lib/"
-      - "/opt/homebrew/opt/qt@6/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
       - "/bin/"
       - "/usr/sbin/"
       - "/sbin/"
+      - "/Users/deepakkumar/.docker/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2931,19 +3094,17 @@ events:
     searched_directories:
       - "/opt/homebrew/opt/qt/lib/"
       - "/opt/homebrew/opt/qt/"
-      - "/opt/homebrew/opt/qt6/lib/"
-      - "/opt/homebrew/opt/qt6/"
-      - "/opt/homebrew/opt/qt@6/lib/"
-      - "/opt/homebrew/opt/qt@6/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
       - "/bin/"
       - "/usr/sbin/"
       - "/sbin/"
+      - "/Users/deepakkumar/.docker/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2960,14 +3121,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -2978,7 +3136,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -3037,21 +3200,10 @@ events:
       - "/opt/homebrew/opt/qt/bin/"
       - "/opt/homebrew/opt/qt/sbin/"
       - "/opt/homebrew/opt/qt/"
-      - "/opt/homebrew/opt/qt6/bin/"
-      - "/opt/homebrew/opt/qt6/sbin/"
-      - "/opt/homebrew/opt/qt6/"
-      - "/opt/homebrew/opt/qt@6/bin/"
-      - "/opt/homebrew/opt/qt@6/sbin/"
-      - "/opt/homebrew/opt/qt@6/"
-      - "/usr/local/opt/qt/bin/"
-      - "/usr/local/opt/qt/sbin/"
-      - "/usr/local/opt/qt/"
-      - "/usr/local/opt/qt6/bin/"
-      - "/usr/local/opt/qt6/sbin/"
-      - "/usr/local/opt/qt6/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -3062,6 +3214,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
@@ -3097,21 +3250,10 @@ events:
       - "/opt/homebrew/opt/qt/bin/glslc"
       - "/opt/homebrew/opt/qt/sbin/glslc"
       - "/opt/homebrew/opt/qt/glslc"
-      - "/opt/homebrew/opt/qt6/bin/glslc"
-      - "/opt/homebrew/opt/qt6/sbin/glslc"
-      - "/opt/homebrew/opt/qt6/glslc"
-      - "/opt/homebrew/opt/qt@6/bin/glslc"
-      - "/opt/homebrew/opt/qt@6/sbin/glslc"
-      - "/opt/homebrew/opt/qt@6/glslc"
-      - "/usr/local/opt/qt/bin/glslc"
-      - "/usr/local/opt/qt/sbin/glslc"
-      - "/usr/local/opt/qt/glslc"
-      - "/usr/local/opt/qt6/bin/glslc"
-      - "/usr/local/opt/qt6/sbin/glslc"
-      - "/usr/local/opt/qt6/glslc"
+      - "/Applications/Docker.app/Contents/Resources/bin/glslc"
+      - "/Users/deepakkumar/.local/bin/glslc"
       - "/opt/homebrew/bin/glslc"
       - "/opt/homebrew/sbin/glslc"
-      - "/Users/deepakkumar/.local/bin/glslc"
       - "/usr/local/bin/glslc"
       - "/System/Cryptexes/App/usr/bin/glslc"
       - "/usr/bin/glslc"
@@ -3122,6 +3264,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/glslc"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/glslc"
       - "/pkg/env/global/bin/glslc"
+      - "/Users/deepakkumar/.docker/bin/glslc"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/glslc"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/glslc"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/glslc"
@@ -3157,14 +3300,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -3175,7 +3315,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -3225,21 +3370,10 @@ events:
       - "/opt/homebrew/opt/qt/bin/"
       - "/opt/homebrew/opt/qt/sbin/"
       - "/opt/homebrew/opt/qt/"
-      - "/opt/homebrew/opt/qt6/bin/"
-      - "/opt/homebrew/opt/qt6/sbin/"
-      - "/opt/homebrew/opt/qt6/"
-      - "/opt/homebrew/opt/qt@6/bin/"
-      - "/opt/homebrew/opt/qt@6/sbin/"
-      - "/opt/homebrew/opt/qt@6/"
-      - "/usr/local/opt/qt/bin/"
-      - "/usr/local/opt/qt/sbin/"
-      - "/usr/local/opt/qt/"
-      - "/usr/local/opt/qt6/bin/"
-      - "/usr/local/opt/qt6/sbin/"
-      - "/usr/local/opt/qt6/"
+      - "/Applications/Docker.app/Contents/Resources/bin/"
+      - "/Users/deepakkumar/.local/bin/"
       - "/opt/homebrew/bin/"
       - "/opt/homebrew/sbin/"
-      - "/Users/deepakkumar/.local/bin/"
       - "/usr/local/bin/"
       - "/System/Cryptexes/App/usr/bin/"
       - "/usr/bin/"
@@ -3250,6 +3384,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
       - "/pkg/env/global/bin/"
+      - "/Users/deepakkumar/.docker/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/"
@@ -3285,21 +3420,10 @@ events:
       - "/opt/homebrew/opt/qt/bin/glslangValidator"
       - "/opt/homebrew/opt/qt/sbin/glslangValidator"
       - "/opt/homebrew/opt/qt/glslangValidator"
-      - "/opt/homebrew/opt/qt6/bin/glslangValidator"
-      - "/opt/homebrew/opt/qt6/sbin/glslangValidator"
-      - "/opt/homebrew/opt/qt6/glslangValidator"
-      - "/opt/homebrew/opt/qt@6/bin/glslangValidator"
-      - "/opt/homebrew/opt/qt@6/sbin/glslangValidator"
-      - "/opt/homebrew/opt/qt@6/glslangValidator"
-      - "/usr/local/opt/qt/bin/glslangValidator"
-      - "/usr/local/opt/qt/sbin/glslangValidator"
-      - "/usr/local/opt/qt/glslangValidator"
-      - "/usr/local/opt/qt6/bin/glslangValidator"
-      - "/usr/local/opt/qt6/sbin/glslangValidator"
-      - "/usr/local/opt/qt6/glslangValidator"
+      - "/Applications/Docker.app/Contents/Resources/bin/glslangValidator"
+      - "/Users/deepakkumar/.local/bin/glslangValidator"
       - "/opt/homebrew/bin/glslangValidator"
       - "/opt/homebrew/sbin/glslangValidator"
-      - "/Users/deepakkumar/.local/bin/glslangValidator"
       - "/usr/local/bin/glslangValidator"
       - "/System/Cryptexes/App/usr/bin/glslangValidator"
       - "/usr/bin/glslangValidator"
@@ -3310,6 +3434,7 @@ events:
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/glslangValidator"
       - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/glslangValidator"
       - "/pkg/env/global/bin/glslangValidator"
+      - "/Users/deepakkumar/.docker/bin/glslangValidator"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/bin/glslangValidator"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/sbin/glslangValidator"
       - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/glslangValidator"
@@ -3345,14 +3470,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -3363,7 +3485,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -3442,35 +3569,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6DBusToolsConfig.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6DBusToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6dbustools-config.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6dbustools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBusTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBusTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6dbustools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6dbustools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6DBusTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6DBusTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6dbustools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6dbustools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6DBusTools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6DBusTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6dbustools.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6dbustools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3512,14 +3639,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -3530,7 +3654,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -3613,35 +3742,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6DBusConfig.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6DBusConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6dbus-config.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6dbus-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBus.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6dbus.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6dbus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6DBus.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6DBus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6dbus.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6dbus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6DBus.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6DBus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6dbus.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6dbus.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3675,14 +3804,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -3693,7 +3819,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -3771,35 +3902,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6GuiConfig.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6GuiConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6gui-config.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6gui-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Gui.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6gui.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Gui.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6gui.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6Gui.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6Gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6gui.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3833,14 +3964,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -3851,7 +3979,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -3921,35 +4054,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6WidgetsConfig.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6WidgetsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6widgets-config.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6widgets-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Widgets.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6widgets.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Widgets.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgets.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6Widgets.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6Widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6widgets.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3983,14 +4116,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -4001,7 +4131,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -4071,35 +4206,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6SqlConfig.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6SqlConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6sql-config.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6sql-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Sql.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6Sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6sql.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Sql.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6sql.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6Sql.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6Sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6sql.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6sql.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -4125,14 +4260,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -4143,7 +4275,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"
@@ -4219,35 +4356,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6Config.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/Qt6Config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6-config.cmake"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/qt6-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/Qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib64/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/Qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/lib/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/Qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6.cps"
+        path: "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/pkgRedirects/share/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -7209,14 +7346,11 @@ events:
     search_context:
       CMAKE_PREFIX_PATH:
         - "/opt/homebrew/opt/qt"
-        - "/opt/homebrew/opt/qt6"
-        - "/opt/homebrew/opt/qt@6"
-        - "/usr/local/opt/qt"
-        - "/usr/local/opt/qt6"
       ENV{PATH}:
+        - "/Applications/Docker.app/Contents/Resources/bin"
+        - "/Users/deepakkumar/.local/bin"
         - "/opt/homebrew/bin"
         - "/opt/homebrew/sbin"
-        - "/Users/deepakkumar/.local/bin"
         - "/usr/local/bin"
         - "/System/Cryptexes/App/usr/bin"
         - "/usr/bin"
@@ -7227,7 +7361,12 @@ events:
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
         - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
         - "/pkg/env/global/bin"
+        - "/opt/homebrew/bin"
+        - "/Applications/Docker.app/Contents/Resources/bin"
         - "/Users/deepakkumar/.local/bin"
+        - "/opt/homebrew/sbin"
+        - "/Users/deepakkumar/.docker/bin"
+        - "/Users/deepakkumar/.docker/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr"

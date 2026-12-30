@@ -1,7 +1,7 @@
 CMakeFiles/HospitalManagement.dir/HospitalManagement_autogen/mocs_compilation.cpp.o: \
-  /Users/deepakkumar/Hospital\ Management\ System/build/HospitalManagement_autogen/mocs_compilation.cpp \
-  /Users/deepakkumar/Hospital\ Management\ System/build/HospitalManagement_autogen/EWIEGA46WW/moc_MainWindow.cpp \
-  /Users/deepakkumar/Hospital\ Management\ System/build/HospitalManagement_autogen/EWIEGA46WW/../../../MainWindow.h \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/build/HospitalManagement_autogen/mocs_compilation.cpp \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/build/HospitalManagement_autogen/EWIEGA46WW/moc_MainWindow.cpp \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/build/HospitalManagement_autogen/EWIEGA46WW/../../../MainWindow.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QMainWindow \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qmainwindow.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtwidgetsglobal.h \

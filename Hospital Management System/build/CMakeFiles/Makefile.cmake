@@ -7,7 +7,7 @@ set(CMAKE_DEPENDS_GENERATOR "Unix Makefiles")
 # The top level Makefile was generated from the following files:
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
-  "/Users/deepakkumar/Hospital Management System/CMakeLists.txt"
+  "/Users/deepakkumar/Hospital-Management-/Hospital Management System/CMakeLists.txt"
   "CMakeFiles/4.5.1/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.5.1/CMakeSystem.cmake"
   "/opt/homebrew/lib/cmake/Qt6/FindWrapAtomic.cmake"
@@ -249,6 +249,11 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/opt/homebrew/opt/qt/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake"
   "/opt/homebrew/opt/qt/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargetsPrecheck.cmake"
   "/opt/homebrew/opt/qt/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake"
+  "/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginAdditionalTargetInfo.cmake"
+  "/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginConfig.cmake"
+  "/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargets-release.cmake"
+  "/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargets.cmake"
+  "/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargetsPrecheck.cmake"
   "/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginAdditionalTargetInfo.cmake"
   "/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginConfig.cmake"
   "/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginTargets-release.cmake"

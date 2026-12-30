@@ -53,10 +53,10 @@ RM = /opt/homebrew/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/Users/deepakkumar/Hospital Management System"
+CMAKE_SOURCE_DIR = "/Users/deepakkumar/Hospital-Management-/Hospital Management System"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/Users/deepakkumar/Hospital Management System/build"
+CMAKE_BINARY_DIR = "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build"
 
 # Utility rule file for HospitalManagement_autogen_timestamp_deps.
 
@@ -81,6 +81,6 @@ CMakeFiles/HospitalManagement_autogen_timestamp_deps.dir/clean:
 .PHONY : CMakeFiles/HospitalManagement_autogen_timestamp_deps.dir/clean
 
 CMakeFiles/HospitalManagement_autogen_timestamp_deps.dir/depend:
-	cd "/Users/deepakkumar/Hospital Management System/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/deepakkumar/Hospital Management System" "/Users/deepakkumar/Hospital Management System" "/Users/deepakkumar/Hospital Management System/build" "/Users/deepakkumar/Hospital Management System/build" "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/HospitalManagement_autogen_timestamp_deps.dir/DependInfo.cmake" "--color=$(COLOR)" HospitalManagement_autogen_timestamp_deps
+	cd "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/Users/deepakkumar/Hospital-Management-/Hospital Management System" "/Users/deepakkumar/Hospital-Management-/Hospital Management System" "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build" "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build" "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/HospitalManagement_autogen_timestamp_deps.dir/DependInfo.cmake" "--color=$(COLOR)" HospitalManagement_autogen_timestamp_deps
 .PHONY : CMakeFiles/HospitalManagement_autogen_timestamp_deps.dir/depend
 

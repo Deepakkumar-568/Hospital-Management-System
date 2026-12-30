@@ -1,6 +1,6 @@
 CMakeFiles/HospitalManagement.dir/Database.cpp.o: \
-  /Users/deepakkumar/Hospital\ Management\ System/Database.cpp \
-  /Users/deepakkumar/Hospital\ Management\ System/Database.h \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Database.cpp \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Database.h \
   /opt/homebrew/opt/qt/include/QtCore/QString \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstring.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qchar.h \

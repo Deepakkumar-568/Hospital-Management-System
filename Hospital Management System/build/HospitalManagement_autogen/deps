@@ -1072,21 +1072,21 @@ HospitalManagement_autogen/timestamp: \
 	/Library/Developer/CommandLineTools/usr/lib/clang/21/include/stdbool.h \
 	/Library/Developer/CommandLineTools/usr/lib/clang/21/include/stddef.h \
 	/Library/Developer/CommandLineTools/usr/lib/clang/21/include/stdint.h \
-	/Users/deepakkumar/Hospital\ Management\ System/Appointment.cpp \
-	/Users/deepakkumar/Hospital\ Management\ System/Appointment.h \
-	/Users/deepakkumar/Hospital\ Management\ System/CMakeLists.txt \
-	/Users/deepakkumar/Hospital\ Management\ System/Database.cpp \
-	/Users/deepakkumar/Hospital\ Management\ System/Database.h \
-	/Users/deepakkumar/Hospital\ Management\ System/Doctor.cpp \
-	/Users/deepakkumar/Hospital\ Management\ System/Doctor.h \
-	/Users/deepakkumar/Hospital\ Management\ System/MainWindow.cpp \
-	/Users/deepakkumar/Hospital\ Management\ System/MainWindow.h \
-	/Users/deepakkumar/Hospital\ Management\ System/Patient.cpp \
-	/Users/deepakkumar/Hospital\ Management\ System/Patient.h \
-	/Users/deepakkumar/Hospital\ Management\ System/build/CMakeFiles/4.5.1/CMakeCXXCompiler.cmake \
-	/Users/deepakkumar/Hospital\ Management\ System/build/CMakeFiles/4.5.1/CMakeSystem.cmake \
-	/Users/deepakkumar/Hospital\ Management\ System/build/HospitalManagement_autogen/moc_predefs.h \
-	/Users/deepakkumar/Hospital\ Management\ System/main.cpp \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Appointment.cpp \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Appointment.h \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/CMakeLists.txt \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Database.cpp \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Database.h \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Doctor.cpp \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Doctor.h \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/MainWindow.cpp \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/MainWindow.h \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Patient.cpp \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Patient.h \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/build/CMakeFiles/4.5.1/CMakeCXXCompiler.cmake \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/build/CMakeFiles/4.5.1/CMakeSystem.cmake \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/build/HospitalManagement_autogen/moc_predefs.h \
+	/Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/main.cpp \
 	/opt/homebrew/Cellar/qtbase/6.12.0_2/include/QtWidgets/QComboBox \
 	/opt/homebrew/Cellar/qtbase/6.12.0_2/include/QtWidgets/QDateEdit \
 	/opt/homebrew/Cellar/qtbase/6.12.0_2/include/QtWidgets/QLabel \
@@ -1533,6 +1533,11 @@ HospitalManagement_autogen/timestamp: \
 	/opt/homebrew/opt/qt/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargets.cmake \
 	/opt/homebrew/opt/qt/lib/cmake/Qt6GuiTools/Qt6GuiToolsTargetsPrecheck.cmake \
 	/opt/homebrew/opt/qt/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake \
+	/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginAdditionalTargetInfo.cmake \
+	/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginConfig.cmake \
+	/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargets-release.cmake \
+	/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargets.cmake \
+	/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargetsPrecheck.cmake \
 	/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginAdditionalTargetInfo.cmake \
 	/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginConfig.cmake \
 	/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginTargets-release.cmake \

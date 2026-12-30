@@ -1,5 +1,5 @@
 CMakeFiles/HospitalManagement.dir/main.cpp.o: \
-  /Users/deepakkumar/Hospital\ Management\ System/main.cpp \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/main.cpp \
   /opt/homebrew/opt/qt/include/QtWidgets/QApplication \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qapplication.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtwidgetsglobal.h \
@@ -1238,7 +1238,7 @@ CMakeFiles/HospitalManagement.dir/main.cpp.o: \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qvarlengtharray.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qalloc.h \
   /opt/homebrew/opt/qt/lib/QtGui.framework/Headers/qguiapplication_platform.h \
-  /Users/deepakkumar/Hospital\ Management\ System/MainWindow.h \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/MainWindow.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QMainWindow \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qmainwindow.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qwidget.h \

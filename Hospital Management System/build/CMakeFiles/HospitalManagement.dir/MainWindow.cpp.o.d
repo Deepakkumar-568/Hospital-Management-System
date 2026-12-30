@@ -1,6 +1,6 @@
 CMakeFiles/HospitalManagement.dir/MainWindow.cpp.o: \
-  /Users/deepakkumar/Hospital\ Management\ System/MainWindow.cpp \
-  /Users/deepakkumar/Hospital\ Management\ System/MainWindow.h \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/MainWindow.cpp \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/MainWindow.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QMainWindow \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qmainwindow.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qtwidgetsglobal.h \
@@ -1285,7 +1285,7 @@ CMakeFiles/HospitalManagement.dir/MainWindow.cpp.o: \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractitemview.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qabstractscrollarea.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qitemselectionmodel.h \
-  /Users/deepakkumar/Hospital\ Management\ System/Database.h \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Database.h \
   /opt/homebrew/opt/qt/include/QtCore/QString \
   /opt/homebrew/opt/qt/include/QtSql/QSqlDatabase \
   /opt/homebrew/opt/qt/lib/QtSql.framework/Headers/qsqldatabase.h \
@@ -1297,9 +1297,9 @@ CMakeFiles/HospitalManagement.dir/MainWindow.cpp.o: \
   /opt/homebrew/opt/qt/lib/QtSql.framework/Headers/qsqlquery.h \
   /opt/homebrew/opt/qt/include/QtSql/QSqlError \
   /opt/homebrew/opt/qt/lib/QtSql.framework/Headers/qsqlerror.h \
-  /Users/deepakkumar/Hospital\ Management\ System/Patient.h \
-  /Users/deepakkumar/Hospital\ Management\ System/Doctor.h \
-  /Users/deepakkumar/Hospital\ Management\ System/Appointment.h \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Patient.h \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Doctor.h \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Appointment.h \
   /opt/homebrew/opt/qt/include/QtWidgets/QHBoxLayout \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qboxlayout.h \
   /opt/homebrew/opt/qt/lib/QtWidgets.framework/Headers/qlayout.h \

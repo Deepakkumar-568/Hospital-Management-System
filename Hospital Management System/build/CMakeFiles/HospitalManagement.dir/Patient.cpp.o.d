@@ -1,6 +1,6 @@
 CMakeFiles/HospitalManagement.dir/Patient.cpp.o: \
-  /Users/deepakkumar/Hospital\ Management\ System/Patient.cpp \
-  /Users/deepakkumar/Hospital\ Management\ System/Patient.h \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Patient.cpp \
+  /Users/deepakkumar/Hospital-Management-/Hospital\ Management\ System/Patient.h \
   /opt/homebrew/opt/qt/include/QtCore/QString \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qstring.h \
   /opt/homebrew/opt/qt/lib/QtCore.framework/Headers/qchar.h \

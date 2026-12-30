@@ -1,15 +1,15 @@
 {
-	"BUILD_DIR" : "/Users/deepakkumar/Hospital Management System/build/HospitalManagement_autogen",
-	"CMAKE_BINARY_DIR" : "/Users/deepakkumar/Hospital Management System/build",
-	"CMAKE_CURRENT_BINARY_DIR" : "/Users/deepakkumar/Hospital Management System/build",
-	"CMAKE_CURRENT_SOURCE_DIR" : "/Users/deepakkumar/Hospital Management System",
+	"BUILD_DIR" : "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/HospitalManagement_autogen",
+	"CMAKE_BINARY_DIR" : "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/Users/deepakkumar/Hospital-Management-/Hospital Management System",
 	"CMAKE_EXECUTABLE" : "/opt/homebrew/bin/cmake",
 	"CMAKE_LIST_FILES" : 
 	[
-		"/Users/deepakkumar/Hospital Management System/CMakeLists.txt",
+		"/Users/deepakkumar/Hospital-Management-/Hospital Management System/CMakeLists.txt",
 		"/opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeSystem.cmake.in",
-		"/Users/deepakkumar/Hospital Management System/build/CMakeFiles/4.5.1/CMakeSystem.cmake",
+		"/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/4.5.1/CMakeSystem.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeUnixFindMake.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake",
 		"/opt/homebrew/share/cmake/Modules/Platform/Darwin-Initialize.cmake",
@@ -67,7 +67,7 @@
 		"/opt/homebrew/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeCXXCompiler.cmake.in",
-		"/Users/deepakkumar/Hospital Management System/build/CMakeFiles/4.5.1/CMakeCXXCompiler.cmake",
+		"/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/4.5.1/CMakeCXXCompiler.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeSystemSpecificInformation.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeGenericSystem.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeInitializeConfigs.cmake",
@@ -96,7 +96,7 @@
 		"/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake",
 		"/opt/homebrew/share/cmake/Modules/Internal/FeatureTesting.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeCXXCompiler.cmake.in",
-		"/Users/deepakkumar/Hospital Management System/build/CMakeFiles/4.5.1/CMakeCXXCompiler.cmake",
+		"/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/4.5.1/CMakeCXXCompiler.cmake",
 		"/opt/homebrew/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake",
 		"/opt/homebrew/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake",
 		"/opt/homebrew/share/cmake/Modules/Linker/AppleClang-CXX.cmake",
@@ -474,6 +474,12 @@
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6SqlTargets-release.cmake",
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6SqlAdditionalTargetInfo.cmake",
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6SqlPlugins.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginConfig.cmake",
+		"/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargetsPrecheck.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargets.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargets-release.cmake",
+		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginAdditionalTargetInfo.cmake",
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginConfig.cmake",
 		"/opt/homebrew/share/cmake/Modules/CMakeFindDependencyMacro.cmake",
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginTargetsPrecheck.cmake",
@@ -482,47 +488,47 @@
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginAdditionalTargetInfo.cmake",
 		"/opt/homebrew/opt/qt/lib/cmake/Qt6Sql/Qt6SqlVersionlessAliasTargets.cmake"
 	],
-	"CMAKE_SOURCE_DIR" : "/Users/deepakkumar/Hospital Management System",
+	"CMAKE_SOURCE_DIR" : "/Users/deepakkumar/Hospital-Management-/Hospital Management System",
 	"CROSS_CONFIG" : false,
 	"CXX_MODULE_UNITS" : [],
-	"DEP_FILE" : "/Users/deepakkumar/Hospital Management System/build/HospitalManagement_autogen/deps",
+	"DEP_FILE" : "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/HospitalManagement_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "HospitalManagement_autogen/timestamp",
 	"HEADERS" : 
 	[
 		[
-			"/Users/deepakkumar/Hospital Management System/Appointment.h",
+			"/Users/deepakkumar/Hospital-Management-/Hospital Management System/Appointment.h",
 			"MU",
 			"EWIEGA46WW/moc_Appointment.cpp",
 			null
 		],
 		[
-			"/Users/deepakkumar/Hospital Management System/Database.h",
+			"/Users/deepakkumar/Hospital-Management-/Hospital Management System/Database.h",
 			"MU",
 			"EWIEGA46WW/moc_Database.cpp",
 			null
 		],
 		[
-			"/Users/deepakkumar/Hospital Management System/Doctor.h",
+			"/Users/deepakkumar/Hospital-Management-/Hospital Management System/Doctor.h",
 			"MU",
 			"EWIEGA46WW/moc_Doctor.cpp",
 			null
 		],
 		[
-			"/Users/deepakkumar/Hospital Management System/MainWindow.h",
+			"/Users/deepakkumar/Hospital-Management-/Hospital Management System/MainWindow.h",
 			"MU",
 			"EWIEGA46WW/moc_MainWindow.cpp",
 			null
 		],
 		[
-			"/Users/deepakkumar/Hospital Management System/Patient.h",
+			"/Users/deepakkumar/Hospital-Management-/Hospital Management System/Patient.h",
 			"MU",
 			"EWIEGA46WW/moc_Patient.cpp",
 			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "/Users/deepakkumar/Hospital Management System/build/HospitalManagement_autogen/include",
-	"MOC_COMPILATION_FILE" : "/Users/deepakkumar/Hospital Management System/build/HospitalManagement_autogen/mocs_compilation.cpp",
+	"INCLUDE_DIR" : "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/HospitalManagement_autogen/include",
+	"MOC_COMPILATION_FILE" : "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/HospitalManagement_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : 
 	[
 		"QT_CORE_LIB",
@@ -574,45 +580,49 @@
 		"-E",
 		"/opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "/Users/deepakkumar/Hospital Management System/build/HospitalManagement_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/HospitalManagement_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : [],
 	"MULTI_CONFIG" : false,
 	"PARALLEL" : 10,
-	"PARSE_CACHE_FILE" : "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/HospitalManagement_autogen.dir/ParseCache.txt",
+	"PARSE_CACHE_FILE" : "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/HospitalManagement_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "/opt/homebrew/opt/qt/share/qt/libexec/moc",
 	"QT_UIC_EXECUTABLE" : "/opt/homebrew/opt/qt/share/qt/libexec/uic",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 12,
-	"SETTINGS_FILE" : "/Users/deepakkumar/Hospital Management System/build/CMakeFiles/HospitalManagement_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE" : "/Users/deepakkumar/Hospital-Management-/Hospital Management System/build/CMakeFiles/HospitalManagement_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
 		[
-			"/Users/deepakkumar/Hospital Management System/Appointment.cpp",
+			"/Users/deepakkumar/Hospital-Management-/Hospital Management System/Appointment.cpp",
 			"MU",
 			null
 		],
 		[
-			"/Users/deepakkumar/Hospital Management System/Database.cpp",
+			"/Users/deepakkumar/Hospital-Management-/Hospital Management System/Database.cpp",
 			"MU",
 			null
 		],
 		[
-			"/Users/deepakkumar/Hospital Management System/Doctor.cpp",
+			"/Users/deepakkumar/Hospital-Management-/Hospital Management System/Doctor.cpp",
 			"MU",
 			null
 		],
 		[
-			"/Users/deepakkumar/Hospital Management System/MainWindow.cpp",
+			"/Users/deepakkumar/Hospital-Management-/Hospital Management System/MainWindow.cpp",
 			"MU",
 			null
 		],
 		[
-			"/Users/deepakkumar/Hospital Management System/Patient.cpp",
+			"/Users/deepakkumar/Hospital-Management-/Hospital Management System/Patient.cpp",
 			"MU",
 			null
 		],
-		[ "/Users/deepakkumar/Hospital Management System/main.cpp", "MU", null ]
+		[
+			"/Users/deepakkumar/Hospital-Management-/Hospital Management System/main.cpp",
+			"MU",
+			null
+		]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],

@@ -1,0 +1,3 @@
+set(__QT_DEPLOY_TARGETS "HospitalManagement")
+set(__QT_DEPLOY_TARGET_HospitalManagement_FILE /Users/deepakkumar/Hospital-Management-/Hospital Management System/build/HospitalManagement)
+set(__QT_DEPLOY_TARGET_HospitalManagement_TYPE EXECUTABLE)
